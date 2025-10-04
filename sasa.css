@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: pink;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    font-family: monospace;
+}
+
+.container_card{
+    background-color: pink;
+    padding: 40px;
+    padding-left: 100px;
+    padding-right: 100px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px black;
+    width: auto;
+
+    input{
+        width: 100%;
+        display: block;
+        background-color: lavender;
+        margin-bottom: 15px;
+        border-radius: 15px;
+        padding: 10px;
+        font-family: monospace;
+    }
+
+    button{
+        width: 100%;
+        border-radius: 25px;
+        padding: 5px;
+        font-family: monospace;
+        background-color: palevioletred;
+        color: white;
+    }
+}

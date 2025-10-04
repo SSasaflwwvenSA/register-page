@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="sasa.css">
+
+    <script>
+        function reset() {
+            document.getElementById(email).value = "";
+            document.getElementById(password).value = "";
+        }
+    </script>
+</head>
+<body>
+    <div class="container_card">
+       <h1>Register</h1>
+       <input type="text" placeholder="Username" id="Username">
+       <input type="password" placeholder="Masukkan Password" id="password">
+       <button type="submit" onclick="reset()">Sign Up</button>
+       <p>Sudah Punya Akun? <a href="/">Login</a></p>
+    </div>
+</body>
+</html>
